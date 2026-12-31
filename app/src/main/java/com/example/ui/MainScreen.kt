@@ -1,6 +1,8 @@
 package com.example.ui
 
 import android.content.res.Configuration
+import androidx.activity.compose.LocalActivityResultRegistryOwner
+import androidx.activity.compose.LocalOnBackPressedDispatcherOwner
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.WindowInsets
@@ -108,19 +110,25 @@ fun MainScreen(viewModel: MainViewModel = viewModel()) {
 
     val baseContext = LocalContext.current
     val baseConfig = LocalConfiguration.current
+    val activityResultOwner = LocalActivityResultRegistryOwner.current
+    val backDispatcherOwner = LocalOnBackPressedDispatcherOwner.current
     val localizedConfig = remember(uiState.settings.language, baseConfig) {
         Configuration(baseConfig).apply {
             setLocale(LocaleHelper.resolveLocale(uiState.settings.language))
         }
     }
     val localizedContext = remember(baseContext, uiState.settings.language) {
-        LocaleHelper.createLocalizedContext(baseContext, uiState.settings.language)
+        LocaleHelper.wrapLocalizedContext(baseContext, uiState.settings.language)
     }
 
-    CompositionLocalProvider(
-        LocalConfiguration provides localizedConfig,
-        LocalContext provides localizedContext
-    ) {
+    val providedValues = buildList {
+        add(LocalConfiguration provides localizedConfig)
+        add(LocalContext provides localizedContext)
+        activityResultOwner?.let { add(LocalActivityResultRegistryOwner provides it) }
+        backDispatcherOwner?.let { add(LocalOnBackPressedDispatcherOwner provides it) }
+    }
+
+    CompositionLocalProvider(values = providedValues.toTypedArray()) {
         BoxWithConstraints(modifier = Modifier.fillMaxSize()) {
         val useRail = maxWidth >= 840.dp
 

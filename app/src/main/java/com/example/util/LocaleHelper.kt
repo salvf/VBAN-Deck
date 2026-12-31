@@ -1,6 +1,8 @@
 package com.example.util
 
 import android.content.Context
+import android.content.ContextWrapper
+import android.content.res.AssetManager
 import android.content.res.Configuration
 import android.content.res.Resources
 import android.os.Build
@@ -45,10 +47,26 @@ object LocaleHelper {
         }.getOrNull()
     }
 
+    /**
+     * Returns a localized standalone Context suitable for ViewModel/Service string lookups.
+     */
     fun createLocalizedContext(base: Context, preference: AppLanguage): Context {
         val locale = resolveLocale(preference)
         val config = Configuration(base.resources.configuration)
         config.setLocale(locale)
         return base.createConfigurationContext(config)
+    }
+
+    /**
+     * Wraps [base] in a [ContextWrapper] with localized [Resources] while preserving the
+     * Activity ContextWrapper chain required by Compose owners such as
+     * `LocalActivityResultRegistryOwner` and `LocalOnBackPressedDispatcherOwner`.
+     */
+    fun wrapLocalizedContext(base: Context, preference: AppLanguage): Context {
+        val localizedResources = createLocalizedContext(base, preference).resources
+        return object : ContextWrapper(base) {
+            override fun getResources(): Resources = localizedResources
+            override fun getAssets(): AssetManager = localizedResources.assets
+        }
     }
 }
