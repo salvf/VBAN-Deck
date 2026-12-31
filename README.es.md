@@ -122,4 +122,4 @@ adb install -r app/build/outputs/apk/debug/app-debug.apk
 
 ## Información del proyecto
 - **Application ID**: `com.aistudio.vbandeck.krtzqm`
-- **Versión**: `2.0` (`versionCode 2`)
+- **Versión**: `3.0` (`versionCode 3`)
