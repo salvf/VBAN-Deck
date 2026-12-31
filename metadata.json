@@ -1,0 +1,6 @@
+{
+  "name": "VBan Deck",
+  "description": "Control inalámbrico LAN para Voicemeeter Banana vía VBAN y Remote API, con transmisión de audio bidireccional de baja latencia entre tu PC y el celular.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

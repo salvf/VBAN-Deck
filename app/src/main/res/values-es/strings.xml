@@ -1,0 +1,231 @@
+<resources>
+    <string name="app_name">VBan Deck</string>
+
+    <!-- Navigation -->
+    <string name="nav_mixer">Mezclador</string>
+    <string name="nav_audio">Audio</string>
+    <string name="nav_connection">Conexión</string>
+    <string name="nav_guide">Guía</string>
+
+    <!-- Foreground service & notifications -->
+    <string name="notification_channel_name">Transmisión VBAN</string>
+    <string name="notification_channel_desc">Mantiene activo el flujo de audio bidireccional en red local</string>
+    <string name="notification_stop">Detener</string>
+    <string name="notif_status_duplex">Audio bidireccional activo (PC ⇄ Celular)</string>
+    <string name="notif_status_rx">Recibiendo audio desde PC (VBAN)</string>
+    <string name="notif_status_tx_internal">Enviando audio del celular → PC</string>
+    <string name="notif_status_tx_mic">Enviando micrófono → PC</string>
+    <string name="notif_status_idle">Servicio VBAN activo</string>
+
+    <!-- Default channel names -->
+    <string name="strip_default_0">Micrófono 1</string>
+    <string name="strip_default_1">Línea / Aux</string>
+    <string name="strip_default_2">Hardware 3</string>
+    <string name="strip_default_3">Escritorio (VAIO)</string>
+    <string name="strip_default_4">Chat / AUX</string>
+    <string name="bus_default_0">Auriculares</string>
+    <string name="bus_default_1">Altavoces</string>
+    <string name="bus_default_2">Monitor 3</string>
+    <string name="bus_default_3">Stream / Mic</string>
+    <string name="bus_default_4">Salida AUX</string>
+
+    <!-- Enums / Labels -->
+    <string name="protocol_vban_label">VBAN Nativo (UDP)</string>
+    <string name="protocol_vban_desc">Directo a Voicemeeter Banana sin software extra</string>
+    <string name="protocol_bridge_label">Remote API Bridge (HTTP)</string>
+    <string name="protocol_bridge_desc">Sincronización bidireccional mediante VoicemeeterRemote64.dll</string>
+
+    <string name="capture_internal_label">Audio del celular</string>
+    <string name="capture_mic_label">Micrófono</string>
+
+    <string name="buffer_low_short">Bajo</string>
+    <string name="buffer_balanced_short">Estable</string>
+    <string name="buffer_safe_short">Seguro</string>
+
+    <string name="audio_preset_48k_stereo_short">48k Est.</string>
+    <string name="audio_preset_44k_stereo_short">44.1k Est.</string>
+    <string name="audio_preset_48k_mono_short">48k Mono</string>
+
+    <string name="lang_system">Sistema</string>
+    <string name="lang_en">English</string>
+    <string name="lang_es">Español</string>
+    <string name="language_section_title">Idioma de la interfaz</string>
+    <string name="language_section_desc">Usa automáticamente el idioma de tu dispositivo (inglés si no está disponible).</string>
+
+    <!-- Mixer Screen -->
+    <string name="mixer_subtitle_vban">Control Banana · VBAN-TEXT</string>
+    <string name="mixer_subtitle_bridge">Control Banana · Remote API Bridge</string>
+    <string name="mixer_reset_all_cd">Poner todos los faders en 0 dB</string>
+    <string name="mixer_restart_engine_cd">Reiniciar motor de audio en Voicemeeter</string>
+    <string name="status_bridge_ms">Bridge %1$dms</string>
+    <string name="status_vban_ip">VBAN · %1$s</string>
+    <string name="status_lan_error">Error LAN</string>
+    <string name="status_testing">Probando…</string>
+    <string name="status_disconnected">Sin conexión</string>
+    <string name="status_stream_duplex">Audio PC⇄Cel</string>
+    <string name="status_stream_rx">Recibiendo Audio</string>
+    <string name="status_stream_tx">Enviando Audio</string>
+    <string name="mixer_section_strips_upper">ENTRADAS (STRIPS)</string>
+    <string name="mixer_section_buses_upper">SALIDAS (BUSES)</string>
+    <string name="mixer_tab_strips">Entradas (5)</string>
+    <string name="mixer_tab_buses">Salidas (5)</string>
+    <string name="mixer_strips_hint">Doble toque en el fader para restablecer a 0.0 dB</string>
+    <string name="mixer_buses_hint">Buses físicos A1–A3 y virtuales B1–B2</string>
+    <string name="channel_type_virtual">Virtual</string>
+    <string name="channel_type_hardware">Hardware</string>
+    <string name="bus_type_virtual">Salida Virtual</string>
+    <string name="bus_type_physical">Salida Física</string>
+    <string name="cd_reset_channel_zero">Restablecer %1$s a 0 dB</string>
+    <string name="cd_rename_channel">Renombrar %1$s</string>
+    <string name="cd_strip_volume">Volumen %1$s</string>
+    <string name="cd_bus_volume">Volumen salida %1$s</string>
+    <string name="cd_toggle_on">%1$s activado</string>
+    <string name="cd_toggle_off">%1$s desactivado</string>
+
+    <!-- Rename Dialog -->
+    <string name="rename_strip_title">Renombrar Strip[%1$d]</string>
+    <string name="rename_bus_title">Renombrar %1$s</string>
+    <string name="rename_dialog_desc">Asigna un nombre fácil de recordar para este canal.</string>
+    <string name="rename_input_label">Etiqueta personalizada</string>
+    <string name="action_save">Guardar</string>
+    <string name="action_cancel">Cancelar</string>
+
+    <!-- Audio Stream Screen -->
+    <string name="audio_title">Audio en Vivo (VBAN)</string>
+    <string name="audio_subtitle">Transmisión bidireccional PCM 16-bit de baja latencia por Wi-Fi</string>
+    <string name="audio_diagram_pc_cd">PC Voicemeeter Banana</string>
+    <string name="audio_diagram_phone_cd">Dispositivo Android</string>
+    <string name="audio_diagram_pc_label">Banana PC</string>
+    <string name="audio_diagram_phone_label">Celular</string>
+    <string name="no_wifi">Sin Wi-Fi</string>
+
+    <string name="rx_card_title">PC → Celular</string>
+    <string name="rx_card_subtitle">Escuchar salida de Voicemeeter Banana</string>
+    <string name="status_live">En vivo</string>
+    <string name="status_waiting">Esperando</string>
+    <string name="status_inactive">Inactivo</string>
+    <string name="status_sending">Enviando</string>
+    <string name="metric_format">Formato</string>
+    <string name="metric_pps">Paquetes/s</string>
+    <string name="metric_buffer">Buffer</string>
+    <string name="metric_loss">Pérdida</string>
+    <string name="metric_dest">Destino</string>
+    <string name="metric_frame">Trama</string>
+    <string name="metric_level">Nivel</string>
+    <string name="channel_mono">Mono</string>
+    <string name="channel_stereo">Estéreo</string>
+    <string name="rx_waiting_hint">Escuchando en %1$s:%2$s. En Voicemeeter VBAN activa un Outgoing Stream llamado \"%3$s\" apuntando a esta IP.</string>
+    <string name="rx_any_stream">cualquiera</string>
+    <string name="rx_stream_label">Stream (opcional)</string>
+    <string name="udp_port_label">Puerto UDP</string>
+    <string name="rx_buffer_title">Buffer de fluidez (anti-cortes)</string>
+    <string name="cd_rx_unmute">Activar sonido</string>
+    <string name="cd_rx_mute">Silenciar recepción</string>
+    <string name="rx_stop_btn">Detener recepción</string>
+    <string name="rx_start_btn">Escuchar audio de PC</string>
+
+    <string name="tx_card_title">Celular → PC</string>
+    <string name="tx_card_subtitle">Enviar audio reproducido o micrófono a Banana</string>
+    <string name="tx_source_internal_title">Audio del celular</string>
+    <string name="tx_source_internal_sub">Música / Apps (Android 10+)</string>
+    <string name="tx_source_mic_title">Micrófono</string>
+    <string name="tx_source_mic_sub">Voz inalámbrica</string>
+    <string name="tx_internal_note">Nota: Android pedirá permiso de captura de pantalla/audio. Algunas apps con DRM pueden restringir la captura interna.</string>
+    <string name="tx_stream_label">Nombre del stream saliente (VBAN Incoming)</string>
+    <string name="tx_format_title">Calidad y formato PCM 16-bit</string>
+    <string name="tx_packet_title">Tamaño de trama VBAN</string>
+    <string name="cd_tx_unmute">Reactivar envío</string>
+    <string name="cd_tx_mute">Silenciar envío</string>
+    <string name="tx_stop_btn">Detener transmisión</string>
+    <string name="tx_start_btn">Enviar audio al PC</string>
+
+    <string name="msg_internal_cancelled">Captura de audio interno cancelada</string>
+    <string name="msg_internal_requires_q">El audio interno requiere Android 10+. Usa modo Micrófono.</string>
+    <string name="msg_record_perm_required">Se requiere permiso de audio para transmitir al PC</string>
+
+    <!-- Connection Screen -->
+    <string name="conn_hero_image_cd">Consola de estudio de audio</string>
+    <string name="conn_phone_ip_label">IP DE ESTE CELULAR (para Voicemeeter)</string>
+    <string name="conn_copy_ip_cd">Copiar IP del celular</string>
+    <string name="conn_ip_copied">IP copiada: %1$s</string>
+    <string name="conn_pill_synced">Sincronizado</string>
+    <string name="conn_pill_vban_ready">VBAN Listo</string>
+    <string name="conn_pill_check">Revisar</string>
+    <string name="conn_pill_standby">En espera</string>
+    <string name="conn_protocol_title">Protocolo de control</string>
+    <string name="conn_pc_title">Equipo PC (Voicemeeter)</string>
+    <string name="conn_save_profile_cd">Guardar perfil actual</string>
+    <string name="conn_host_ip_label">IP local del PC (ej. 192.168.1.50)</string>
+    <string name="conn_vban_port_label">Puerto VBAN</string>
+    <string name="conn_bridge_port_label">Puerto Bridge</string>
+    <string name="conn_cmd_stream_label">Nombre stream comandos (VBAN-TEXT)</string>
+    <string name="conn_save_and_test">Guardar y probar</string>
+    <string name="conn_scanning">Buscando…</string>
+    <string name="conn_scan_lan">Buscar LAN</string>
+    <string name="conn_discovered_title">Equipos detectados (VBAN-PING)</string>
+    <string name="conn_profiles_title">Perfiles guardados</string>
+    <string name="conn_delete_profile_cd">Eliminar perfil %1$s</string>
+    <string name="conn_log_title">Monitor de comandos enviados</string>
+    <string name="conn_log_empty">Mueve un fader en Mezclador para ver los paquetes Remote API en vivo.</string>
+    <string name="conn_save_profile_dialog_title">Guardar perfil PC</string>
+    <string name="conn_profile_name_label">Nombre (ej. PC Estudio)</string>
+
+    <!-- Guide Screen -->
+    <string name="guide_title">Guía de Configuración</string>
+    <string name="guide_subtitle">Conecta Voicemeeter Banana en 4 pasos rápidos dentro de tu Wi-Fi</string>
+    <string name="guide_step1_title">Activar VBAN en Voicemeeter Banana</string>
+    <string name="guide_step1_desc">Abre Voicemeeter Banana en tu PC, haz clic en el botón superior derecho \"VBAN\" y activa \"VBAN is ON\". Verifica que el puerto sea %1$d.</string>
+    <string name="guide_step2_title">Control remoto de volumen (VBAN-TEXT)</string>
+    <string name="guide_step2_desc">En la sección \"Incoming Streams\" (abajo a la izquierda), activa una fila de tipo TEXT:\n• Stream Name: %1$s\n• IP Address From: %2$s\n• Port: %3$d</string>
+    <string name="guide_step3_title">Enviar audio de PC → Celular</string>
+    <string name="guide_step3_desc">En \"Outgoing Streams\" (izquierda):\n• Source: BUS A1 (o B1)\n• Stream Name: %1$s\n• IP Address To: %2$s\n• Port: %3$d · SR: 48000 Hz · 2 ch · PCM 16</string>
+    <string name="guide_step4_title">Recibir audio de Celular → PC</string>
+    <string name="guide_step4_desc">En \"Incoming Streams\" (derecha), activa una fila de audio:\n• Stream Name: %1$s\n• IP Address From: %2$s\n• Destination: Virtual In (Strip 4 o 5)\n• Port: %3$d</string>
+    <string name="guide_firewall_title">Permitir puerto UDP %1$d en Windows Firewall</string>
+    <string name="guide_firewall_sub">Ejecuta en PowerShell (como Administrador) si no llegan paquetes:</string>
+    <string name="guide_bridge_title">Puente HTTP opcional (VoicemeeterRemote64.dll)</string>
+    <string name="guide_bridge_sub">Si deseas lectura bidireccional en vivo desde la DLL oficial de Voicemeeter Remote API, ejecuta este script en tu PC y activa \"Remote API Bridge\" en Conexión:</string>
+    <string name="guide_bridge_comment"># Puente opcional VoicemeeterRemote64.dll -> HTTP JSON (puerto %1$d)\n# Requiere: pip install voicemeeter-api flask</string>
+    <string name="cd_copy_code">Copiar código</string>
+    <string name="msg_powershell_copied">Comando PowerShell copiado</string>
+    <string name="msg_bridge_script_copied">Script Python Bridge copiado</string>
+
+    <!-- ViewModel & Network Status / Toasts -->
+    <string name="vm_ready_vban">Listo para enviar comandos VBAN por UDP</string>
+    <string name="vm_vban_ready_host">VBAN UDP listo → %1$s:%2$d</string>
+    <string name="vm_bridge_synced">Sincronizado · %1$s</string>
+    <string name="vm_bridge_no_reply">Bridge HTTP sin respuesta: %1$s</string>
+    <string name="vm_channel_updated">Canal actualizado</string>
+    <string name="vm_bus_updated">Bus actualizado</string>
+    <string name="vm_restart_sent">Comando Reiniciar Motor enviado</string>
+    <string name="vm_all_reset">Todos los faders en 0.0 dB</string>
+    <string name="vm_send_error">Error enviando (%1$s): %2$s</string>
+    <string name="vm_settings_saved">Configuración guardada</string>
+    <string name="vm_testing_host">Probando conexión con %1$s…</string>
+    <string name="vm_vban_reply">Respuesta VBAN de %1$s (%2$d ms)</string>
+    <string name="vm_vban_reply_toast">Voicemeeter respondió en %1$d ms</string>
+    <string name="vm_vban_sent_no_ping">Paquete UDP enviado. Sin respuesta PING (normal en algunas versiones)</string>
+    <string name="vm_udp_send_fail">No se pudo enviar UDP: %1$s</string>
+    <string name="vm_bridge_connected">Conectado a %1$s (%2$d ms)</string>
+    <string name="vm_bridge_connected_toast">Bridge conectado (%1$d ms)</string>
+    <string name="vm_connect_wifi_first">Conecta el celular a una red Wi-Fi primero</string>
+    <string name="vm_scan_none">No hubo respuestas VBAN-PING. Puedes ingresar la IP manualmente.</string>
+    <string name="vm_scan_found">%1$d equipo(s) VBAN encontrado(s)</string>
+    <string name="vm_host_selected">Host seleccionado: %1$s</string>
+    <string name="vm_profile_saved">Perfil \'%1$s\' guardado</string>
+    <string name="vm_profile_loaded">Perfil \'%1$s\' cargado</string>
+
+    <!-- Error fallbacks -->
+    <string name="err_unknown">desconocido</string>
+    <string name="err_network">red</string>
+    <string name="err_udp_port">Error UDP puerto %1$d: %2$s</string>
+    <string name="err_playback">Error de reproducción: %1$s</string>
+    <string name="err_internal_min_q">Audio interno requiere Android 10 o superior</string>
+    <string name="err_projection_denied">Permiso de captura de pantalla/audio no concedido</string>
+    <string name="err_audio_record_init">No se pudo inicializar el capturador de audio</string>
+    <string name="err_audio_read">Error leyendo audio (%1$d)</string>
+    <string name="err_tx_stream">Error al transmitir audio</string>
+    <string name="err_empty_ip">IP no configurada</string>
+    <string name="err_invalid_port">Puerto inválido</string>
+    <string name="err_empty_response">Respuesta vacía</string>
+</resources>
